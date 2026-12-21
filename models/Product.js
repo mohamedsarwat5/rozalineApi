@@ -75,6 +75,7 @@ const productSchema = new mongoose.Schema(
           "80-120 kg",
           "Up to 80 kg (Bust: 105)",
           "Up to 110 kg (Bust: 120)",
+          "one size (Bust:12)",
           "Up to 110 kg",
         ],
       },
@@ -83,7 +84,7 @@ const productSchema = new mongoose.Schema(
     availableLengths: [
       {
         type: String,
-        enum: ["100", "105", "110", "150"],
+        enum: ["100", "105", "110", "143", "150"],
       },
     ],
   },
