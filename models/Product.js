@@ -77,6 +77,8 @@ const productSchema = new mongoose.Schema(
           "Up to 110 kg (Bust: 120)",
           "one size (Bust: 125)",
           "Up to 110 kg",
+          "Bust 108",
+          "Bust 118",
         ],
       },
     ],
